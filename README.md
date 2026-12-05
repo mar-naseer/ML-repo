@@ -2,5 +2,5 @@
 
 # ML-repo
 
-practice ML basics
+practicing ML basics
 end to end
